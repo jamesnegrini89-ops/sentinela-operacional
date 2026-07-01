@@ -96,7 +96,15 @@
       const final=await SentinelaAI.generate(prompt,text=>{$("#historyOutput").value=text;updateCount();});
       $("#historyOutput").value=data.outputMode==="500"?SentinelaRules.to500(final):final;
       updateCount();$("#generationStatus").textContent="Texto gerado pela IA local. Faça revisão rigorosa antes de utilizar.";toast("Geração local concluída.");
-    }catch(e){$("#generationStatus").textContent=`Falha na IA local: ${e.message}`;toast(`Falha: ${e.message}`);}
+    }catch(e){
+      $("#generationStatus").textContent=`Falha na IA local: ${e.message}`;
+      toast(`Falha: ${e.message}`);
+      if(!SentinelaAI.isReady()){
+        $("#installAIButton").disabled=false;
+        $("#installAIButton").textContent="Recarregar IA local";
+        $("#aiProgressText").textContent="O motor foi reiniciado. Recarregue a IA local antes de tentar novamente.";
+      }
+    }
     finally{$("#generateAIButton").disabled=false;}
   }
 
@@ -138,7 +146,13 @@
   function registerSW(){if("serviceWorker"in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(console.error));}
   function installPrompt(){window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredInstallPrompt=e;$("#installButton").hidden=false;});$("#installButton").onclick=async()=>{if(!deferredInstallPrompt)return;deferredInstallPrompt.prompt();await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;$("#installButton").hidden=true;};}
 
-  function checkAI(){const ok=SentinelaAI.supported();$("#aiCompatibility").innerHTML=ok?"<strong>Compatível:</strong> WebGPU foi detectado. O modelo ainda pode falhar por falta de memória.":"<strong>Não compatível:</strong> WebGPU não foi detectado. Use o gerador offline normal.";$("#installAIButton").disabled=!ok;}
+  async function checkAI(){
+    const ok=await SentinelaAI.supported();
+    $("#aiCompatibility").innerHTML=ok
+      ?"<strong>Compatível:</strong> uma GPU WebGPU foi detectada. O modelo ainda pode falhar por memória ou driver."
+      :"<strong>Não compatível:</strong> nenhuma GPU WebGPU utilizável foi encontrada. Use o gerador offline normal.";
+    $("#installAIButton").disabled=!ok;
+  }
   async function installAI(){
     $("#installAIButton").disabled=true;$("#aiProgress").value=0;
     try{await SentinelaAI.load(r=>{$("#aiProgress").value=Math.max(0,Math.min(1,r.progress||0));$("#aiProgressText").textContent=r.text;});$("#installAIButton").textContent="IA local carregada";$("#generationStatus").textContent="IA local pronta para gerar textos.";toast("IA local pronta.");}
@@ -159,6 +173,6 @@
     $("#installAIButton").onclick=installAI;window.addEventListener("online",connection);window.addEventListener("offline",connection);
   }
 
-  async function init(){bind();connection();registerSW();installPrompt();checkAI();await initBases();await renderSaved();updateCount();}
+  async function init(){bind();connection();registerSW();installPrompt();await checkAI();await initBases();await renderSaved();updateCount();}
   document.addEventListener("DOMContentLoaded",init);
 })();
