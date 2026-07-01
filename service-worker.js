@@ -1,4 +1,4 @@
-const CACHE_NAME="sentinela-operacional-v2.0.0";
+const CACHE_NAME="sentinela-operacional-v2.0.2";
 const ASSETS=[
   "./","./index.html","./manifest.webmanifest","./css/styles.css",
   "./js/db.js","./js/rules.js","./js/local-ai.js","./js/app.js",
