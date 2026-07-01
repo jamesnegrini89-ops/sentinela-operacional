@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#102538">
+  <meta name="description" content="Assistente offline para redação e conferência de históricos policiais.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./css/styles.css">
+  <title>Sentinela Operacional</title>
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">SO</div>
+      <div>
+        <p class="eyebrow">ASSISTENTE OFFLINE</p>
+        <h1>Sentinela Operacional</h1>
+        <p class="subtitle">Redação guiada, POP local e referências jurídicas no próprio aparelho.</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <span id="connectionBadge" class="badge">Verificando conexão…</span>
+      <button id="installButton" class="button secondary" hidden>Instalar aplicativo</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="notice warning">
+      <strong>Aplicativo não oficial.</strong> Ferramenta de apoio à redação e conferência.
+      Não substitui o POP vigente, a legislação, ordens institucionais, a autoridade competente ou a avaliação do policial.
+      Nunca aceite no texto fatos que não tenham sido informados ou constatados.
+    </section>
+
+    <nav class="tabs" aria-label="Seções do aplicativo">
+      <button class="tab active" data-tab="assistant">Assistente</button>
+      <button class="tab" data-tab="saved">Salvos</button>
+      <button class="tab" data-tab="procedures">POP local</button>
+      <button class="tab" data-tab="laws">Legislação</button>
+      <button class="tab" data-tab="localai">IA local</button>
+      <button class="tab" data-tab="help">Ajuda</button>
+    </nav>
+
+    <section id="assistant" class="tab-panel active">
+      <div class="grid main-grid">
+        <article class="card">
+          <div class="section-heading">
+            <div>
+              <p class="step-label">ETAPA 1</p>
+              <h2>Conte o que aconteceu</h2>
+            </div>
+            <span id="procedureBaseBadge" class="status-pill">Base demonstrativa</span>
+          </div>
+
+          <label for="rawNarrative">Relato rápido</label>
+          <textarea id="rawNarrative" rows="7" placeholder="Exemplo: senhor Juarez fez contato com a guarnição e informou que emprestou o celular para um indivíduo. Depois suspeitou que o indivíduo acessou informações do aparelho. Foram verificadas placas dos veículos indicados, mas o suspeito não foi identificado."></textarea>
+          <p class="hint">Pode escrever com suas palavras. Depois complete somente os campos que souber.</p>
+
+          <div class="button-row">
+            <button id="analyzeNarrativeButton" class="button secondary">Analisar relato e preencher</button>
+            <button id="loadExampleButton" class="button ghost">Carregar exemplo fictício</button>
+          </div>
+
+          <details class="guided-panel" open>
+            <summary>Preenchimento guiado</summary>
+
+            <label for="occurrenceType">Tipo principal da ocorrência</label>
+            <select id="occurrenceType">
+              <option value="auto">Detectar automaticamente</option>
+              <optgroup label="Atendimento e documentação">
+                <option value="dados_celular">Suspeita de acesso indevido a celular ou dados</option>
+                <option value="abordagem">Abordagem / busca pessoal</option>
+                <option value="atitude_suspeita">Pessoa em atitude suspeita</option>
+                <option value="prisao">Prisão em flagrante / algemas</option>
+                <option value="mandado">Cumprimento de mandado</option>
+                <option value="preservacao_local">Preservação de local / cadeia de custódia</option>
+                <option value="apoio_area">Apoio / recobrimento de área</option>
+                <option value="encerramento">Encerramento no local / ocorrência inexistente</option>
+              </optgroup>
+              <optgroup label="Crimes e contravenções">
+                <option value="homicidio">Homicídio</option>
+                <option value="feminicidio">Feminicídio</option>
+                <option value="roubo">Roubo</option>
+                <option value="furto">Furto</option>
+                <option value="trafico">Tráfico de drogas</option>
+                <option value="drogas_consumo">Posse de drogas</option>
+                <option value="arma_fogo">Arma de fogo / munição</option>
+                <option value="lesao_corporal">Lesão corporal</option>
+                <option value="vias_fato">Vias de fato ou rixa</option>
+                <option value="dano">Dano</option>
+                <option value="ameaca_injuria">Ameaça, injúria ou difamação</option>
+                <option value="perseguicao_perturbacao">Perseguição ou perturbação</option>
+                <option value="desacato">Desacato</option>
+                <option value="desobediencia">Desobediência</option>
+              </optgroup>
+              <optgroup label="Proteção e vulnerabilidade">
+                <option value="violencia_domestica">Violência doméstica contra a mulher</option>
+                <option value="crianca_adolescente">Criança ou adolescente</option>
+                <option value="henry_borel">Lei Henry Borel</option>
+                <option value="saude_mental">Emergência em saúde mental</option>
+                <option value="crise_suicida">Pessoa em crise suicida</option>
+                <option value="pessoa_perdida">Pessoa perdida</option>
+              </optgroup>
+              <optgroup label="Trânsito">
+                <option value="transito_danos">Acidente com danos materiais</option>
+                <option value="transito_sem_habilitacao">Direção sem habilitação</option>
+                <option value="transito_alcool">Álcool ou capacidade psicomotora alterada</option>
+                <option value="transito_lesao">Lesão corporal no trânsito</option>
+                <option value="transito_homicidio">Homicídio culposo no trânsito</option>
+              </optgroup>
+              <optgroup label="Outras situações">
+                <option value="encontro_cadaver">Encontro de cadáver</option>
+                <option value="objeto_encontrado">Objeto encontrado ou recuperado</option>
+                <option value="animais_via">Animais em via pública</option>
+                <option value="apoio_samu">Apoio ao SAMU</option>
+                <option value="outros">Outros</option>
+              </optgroup>
+            </select>
+
+            <div class="grid two-columns compact">
+              <div>
+                <label for="serviceOrigin">Como a guarnição tomou conhecimento?</label>
+                <select id="serviceOrigin">
+                  <option value="">Não informado</option>
+                  <option value="contato_direto">Contato direto do comunicante</option>
+                  <option value="acionamento">Acionamento pela sala de operações</option>
+                  <option value="patrulhamento">Constatação durante patrulhamento</option>
+                  <option value="apoio">Solicitação de apoio</option>
+                  <option value="apresentacao">Apresentação espontânea</option>
+                </select>
+              </div>
+              <div>
+                <label for="requester">Comunicante ou solicitante</label>
+                <input id="requester" type="text" placeholder="Ex.: Sr. Juarez ou comunicante">
+              </div>
+            </div>
+
+            <div class="grid two-columns compact">
+              <div>
+                <label for="dateTime">Data e hora</label>
+                <input id="dateTime" type="datetime-local">
+              </div>
+              <div>
+                <label for="location">Local</label>
+                <input id="location" type="text" placeholder="Ex.: via pública, residência, município">
+              </div>
+            </div>
+
+            <label for="team">Guarnição / equipe</label>
+            <input id="team" type="text" placeholder="Ex.: guarnição de serviço">
+
+            <label for="reportedFacts">O que foi relatado por outra pessoa?</label>
+            <textarea id="reportedFacts" rows="4" placeholder="Use este campo para declarações do comunicante, vítima, testemunha ou abordado."></textarea>
+
+            <label for="observedFacts">O que a guarnição efetivamente constatou?</label>
+            <textarea id="observedFacts" rows="4" placeholder="Descreva apenas aquilo que a guarnição visualizou, verificou ou confirmou."></textarea>
+
+            <label for="objects">Objetos, documentos, vestígios ou materiais</label>
+            <textarea id="objects" rows="3" placeholder="Informe o que existia, onde estava e o destino, se souber."></textarea>
+
+            <label for="diligences">Diligências realizadas</label>
+            <textarea id="diligences" rows="4" placeholder="Ex.: buscas, consultas, contato com testemunhas, verificação de placas, fotografias."></textarea>
+
+            <label for="diligenceResult">Resultado das diligências</label>
+            <textarea id="diligenceResult" rows="3" placeholder="Ex.: suspeito não localizado; autoria não identificada; veículo regular."></textarea>
+
+            <label for="measures">Providências, orientações e encaminhamentos</label>
+            <textarea id="measures" rows="4" placeholder="Ex.: partes orientadas, objeto apreendido, condução, atendimento médico, registro confeccionado."></textarea>
+
+            <label for="notConfirmed">O que permaneceu sem confirmação?</label>
+            <textarea id="notConfirmed" rows="3" placeholder="Ex.: não há comprovação de acesso aos dados; autoria não identificada."></textarea>
+
+            <fieldset>
+              <legend>Elementos presentes</legend>
+              <div class="checkbox-grid">
+                <label><input type="checkbox" value="abordagem" class="fact-check"> Abordagem</label>
+                <label><input type="checkbox" value="busca_pessoal" class="fact-check"> Busca pessoal</label>
+                <label><input type="checkbox" value="apreensao" class="fact-check"> Apreensão</label>
+                <label><input type="checkbox" value="testemunha" class="fact-check"> Testemunha</label>
+                <label><input type="checkbox" value="vitima" class="fact-check"> Vítima</label>
+                <label><input type="checkbox" value="conducao" class="fact-check"> Condução</label>
+                <label><input type="checkbox" value="algemas" class="fact-check"> Algemas</label>
+                <label><input type="checkbox" value="uso_forca" class="fact-check"> Uso da força</label>
+                <label><input type="checkbox" value="ingresso_domicilio" class="fact-check"> Ingresso em domicílio</label>
+                <label><input type="checkbox" value="atendimento_medico" class="fact-check"> Atendimento médico</label>
+              </div>
+            </fieldset>
+
+            <div class="grid two-columns compact">
+              <div>
+                <label for="outputMode">Formato desejado</label>
+                <select id="outputMode">
+                  <option value="complete">Completo e detalhado</option>
+                  <option value="objective">Objetivo</option>
+                  <option value="500">Até 500 caracteres</option>
+                </select>
+              </div>
+              <div>
+                <label for="historyTitle">Título para salvar</label>
+                <input id="historyTitle" type="text" placeholder="Ex.: Suspeita de acesso a celular">
+              </div>
+            </div>
+          </details>
+
+          <div class="button-row prominent">
+            <button id="generateOfflineButton" class="button primary">Gerar histórico completo offline</button>
+            <button id="generateAIButton" class="button ai-button">Gerar com IA local</button>
+            <button id="clearButton" class="button ghost">Limpar</button>
+          </div>
+          <p class="hint">O primeiro botão funciona em qualquer aparelho. A IA local exige instalação opcional do modelo na aba “IA local”.</p>
+        </article>
+
+        <article class="card output-card">
+          <div class="section-heading">
+            <div>
+              <p class="step-label">ETAPA 2</p>
+              <h2>Resultado para revisão</h2>
+            </div>
+            <span id="charCount" class="counter">0 caracteres</span>
+          </div>
+
+          <div id="generationStatus" class="status-box compact-status">
+            Aguardando o relato.
+          </div>
+
+          <label for="historyOutput">Histórico sugerido</label>
+          <textarea id="historyOutput" rows="18" placeholder="O texto será gerado aqui e continuará editável."></textarea>
+
+          <div class="button-row">
+            <button id="copyButton" class="button secondary">Copiar</button>
+            <button id="saveButton" class="button secondary">Salvar no aparelho</button>
+            <button id="exportButton" class="button ghost">Exportar TXT</button>
+            <button id="make500Button" class="button ghost">Criar versão de 500 caracteres</button>
+          </div>
+
+          <div class="result-block">
+            <h3>Informações a confirmar</h3>
+            <ul id="questionsOutput" class="result-list">
+              <li>Analise o relato para receber perguntas de conferência.</li>
+            </ul>
+          </div>
+
+          <div class="result-block">
+            <h3>POPs relacionados</h3>
+            <ul id="popReferencesOutput" class="result-list">
+              <li>Importe a base POP local para receber referências específicas.</li>
+            </ul>
+          </div>
+
+          <div class="result-block">
+            <h3>Procedimentos para conferência</h3>
+            <ul id="proceduresOutput" class="result-list">
+              <li>Os procedimentos serão selecionados conforme o relato.</li>
+            </ul>
+          </div>
+
+          <div class="result-block">
+            <h3>Base legal relacionada</h3>
+            <ul id="legalOutput" class="result-list">
+              <li>As referências jurídicas serão relacionadas conforme a ocorrência.</li>
+            </ul>
+          </div>
+
+          <div class="result-block">
+            <h3>Alertas de redação e legalidade</h3>
+            <ul id="alertsOutput" class="result-list alert-list">
+              <li>Não acrescente fatos, diligências ou orientações que não tenham ocorrido.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="saved" class="tab-panel">
+      <article class="card">
+        <div class="section-heading">
+          <div>
+            <h2>Históricos salvos neste aparelho</h2>
+            <p class="hint">Os registros permanecem no navegador e não são enviados ao GitHub.</p>
+          </div>
+          <button id="deleteAllButton" class="button danger">Apagar todos</button>
+        </div>
+        <div id="savedList" class="saved-list"><p>Nenhum histórico salvo.</p></div>
+      </article>
+    </section>
+
+    <section id="procedures" class="tab-panel">
+      <div class="grid two-columns">
+        <article class="card">
+          <h2>Importar base do POP</h2>
+          <p>O arquivo do POP deve ficar fora do GitHub público e ser importado em cada aparelho.</p>
+          <label for="baseFile">Selecionar arquivo JSON</label>
+          <input id="baseFile" type="file" accept=".json,application/json">
+          <div class="button-row">
+            <button id="importBaseButton" class="button primary">Importar e ativar base</button>
+            <button id="restoreBaseButton" class="button ghost">Usar base demonstrativa</button>
+            <button id="exportBaseButton" class="button secondary">Exportar base ativa</button>
+          </div>
+          <div id="baseStatus" class="status-box">Carregando base…</div>
+        </article>
+
+        <article class="card">
+          <h2>Pesquisar procedimento</h2>
+          <label for="baseSearch">Palavra ou assunto</label>
+          <input id="baseSearch" type="search" placeholder="Ex.: busca pessoal, tráfico, violência doméstica">
+          <div id="baseList" class="law-list"><p>Carregando…</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="laws" class="tab-panel">
+      <article class="card">
+        <div class="section-heading">
+          <div>
+            <h2>Legislação e jurisprudência</h2>
+            <p class="hint">Resumos para consulta offline. Confira a redação oficial quando necessário.</p>
+          </div>
+          <span id="lawBaseStatus" class="status-pill">Carregando…</span>
+        </div>
+        <label for="lawSearch">Pesquisar</label>
+        <input id="lawSearch" type="search" placeholder="Ex.: domicílio, busca pessoal, drogas, trânsito, algemas">
+        <div id="lawList" class="law-list"><p>Carregando base jurídica…</p></div>
+      </article>
+    </section>
+
+    <section id="localai" class="tab-panel">
+      <div class="grid two-columns">
+        <article class="card">
+          <p class="step-label">RECURSO OPCIONAL</p>
+          <h2>IA executada no aparelho</h2>
+          <p>
+            O modelo é baixado uma única vez e depois pode redigir textos sem enviar o relato para um servidor.
+            O download é grande e pode não funcionar em celulares incompatíveis com WebGPU.
+          </p>
+          <div id="aiCompatibility" class="status-box">Verificando compatibilidade…</div>
+          <div class="ai-meta">
+            <p><strong>Modelo:</strong> Llama 3.2 1B Instruct</p>
+            <p><strong>Download aproximado:</strong> cerca de 1 GB</p>
+            <p><strong>Requisito:</strong> Chrome atualizado e WebGPU</p>
+          </div>
+          <button id="installAIButton" class="button ai-button">Baixar e carregar IA local</button>
+          <div class="progress-wrap" aria-label="Progresso do modelo">
+            <progress id="aiProgress" max="1" value="0"></progress>
+            <span id="aiProgressText">Modelo ainda não carregado.</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Como usar</h2>
+          <ol class="result-list">
+            <li>Conecte o aparelho ao Wi-Fi.</li>
+            <li>Toque em “Baixar e carregar IA local”.</li>
+            <li>Não feche a tela durante o primeiro download.</li>
+            <li>Depois de aparecer “IA pronta”, volte à aba Assistente.</li>
+            <li>Preencha o relato e toque em “Gerar com IA local”.</li>
+          </ol>
+          <div class="notice warning">
+            Modelos pequenos podem cometer erros. O aplicativo enviará instruções para não inventar fatos,
+            mas você deve conferir cada frase antes de utilizar.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="help" class="tab-panel">
+      <article class="card">
+        <h2>Uso seguro</h2>
+        <ul class="result-list">
+          <li>O aplicativo é uma ferramenta não oficial de apoio.</li>
+          <li>Importe o POP somente em aparelhos e ambientes autorizados.</li>
+          <li>Não publique a base do POP no GitHub público.</li>
+          <li>Evite inserir CPF, telefone, endereço completo, dados de crianças ou informações de inteligência.</li>
+          <li>Separe no relato aquilo que foi declarado daquilo que a guarnição efetivamente constatou.</li>
+          <li>Revise o texto, os procedimentos e a legislação antes de qualquer utilização oficial.</li>
+          <li>Ao limpar os dados do navegador, os históricos, a base POP e o modelo local podem ser apagados.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span>Sentinela Operacional — aplicativo não oficial</span>
+    <span>Versão 2.0.0</span>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/db.js"></script>
+  <script src="./js/rules.js"></script>
+  <script src="./js/local-ai.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

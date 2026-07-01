@@ -1,0 +1,53 @@
+*{box-sizing:border-box}
+:root{
+  color-scheme:light;
+  --bg:#edf2f5;--surface:#fff;--surface-soft:#f6f9fb;--text:#15212b;--muted:#5f6d78;
+  --primary:#102538;--primary2:#1c4b68;--accent:#c59a37;--accent2:#e6c66e;
+  --border:#d6e0e7;--danger:#9d2d2d;--warning:#fff7dc;--warning-border:#dbb74f;
+  --shadow:0 12px 34px rgba(16,37,56,.10);--radius:17px
+}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}
+button,input,select,textarea{font:inherit}
+.app-header{display:flex;justify-content:space-between;gap:24px;padding:25px max(18px,calc((100vw - 1320px)/2));background:linear-gradient(135deg,#081925,#173d55);color:#fff}
+.brand{display:flex;align-items:center;gap:16px}
+.brand-mark{display:grid;place-items:center;width:68px;height:68px;border:2px solid var(--accent2);border-radius:18px;background:#0e2b3e;color:var(--accent2);font-size:1.45rem;font-weight:900;box-shadow:inset 0 0 0 5px rgba(255,255,255,.04)}
+.app-header h1{margin:0;font-size:clamp(1.7rem,4vw,2.65rem)}
+.eyebrow,.step-label{margin:0 0 5px;color:#ebcf83;font-size:.76rem;font-weight:900;letter-spacing:.16em}
+.step-label{color:var(--primary2)}
+.subtitle{max-width:760px;margin:6px 0 0;color:#dbe7ee}
+.header-actions{display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.container{width:min(1320px,calc(100% - 30px));margin:20px auto 40px}
+.notice{margin-bottom:17px;padding:14px 16px;border:1px solid;border-radius:12px}
+.notice.warning{background:var(--warning);border-color:var(--warning-border)}
+.tabs{display:flex;gap:8px;margin-bottom:17px;overflow-x:auto;scrollbar-width:thin}
+.tab{flex:0 0 auto;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text);padding:10px 16px;cursor:pointer;font-weight:800}
+.tab.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.tab-panel{display:none}.tab-panel.active{display:block}
+.grid{display:grid;gap:18px}.main-grid{grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr)}.two-columns{grid-template-columns:repeat(2,minmax(0,1fr))}.compact{gap:12px}
+.card{padding:22px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
+.card h2{margin-top:0}.section-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+label,legend{display:block;margin:14px 0 6px;font-weight:800}
+input,select,textarea{width:100%;border:1px solid #c9d5de;border-radius:10px;background:#fff;color:var(--text);padding:11px 12px;outline:none}
+textarea{resize:vertical}input:focus,select:focus,textarea:focus{border-color:var(--primary2);box-shadow:0 0 0 3px rgba(28,75,104,.12)}
+.hint{color:var(--muted);font-size:.9rem}
+.guided-panel{margin-top:18px;border:1px solid var(--border);border-radius:13px;padding:0 15px 16px;background:var(--surface-soft)}
+.guided-panel summary{cursor:pointer;padding:14px 0;font-weight:900}
+fieldset{margin-top:16px;border:1px solid var(--border);border-radius:12px}
+.checkbox-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px}
+.checkbox-grid label{display:flex;align-items:flex-start;gap:8px;margin:0;font-weight:500}.checkbox-grid input{width:auto;margin-top:4px}
+.button-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.button-row.prominent{padding-top:4px}
+.button{border:0;border-radius:10px;padding:10px 15px;cursor:pointer;font-weight:900}
+.button:disabled{opacity:.55;cursor:not-allowed}.button.primary{background:var(--primary);color:#fff}.button.secondary{background:#e5edf3;color:var(--primary)}.button.ghost{border:1px solid var(--border);background:#fff;color:var(--text)}.button.danger{background:var(--danger);color:#fff}.button.ai-button{background:linear-gradient(135deg,#5a2b83,#244f8b);color:#fff}
+.badge,.status-pill{display:inline-flex;align-items:center;min-height:33px;padding:7px 11px;border-radius:999px;font-weight:800;font-size:.84rem}
+.badge{background:rgba(255,255,255,.13);color:#fff}.badge.offline{background:#7d3030}.status-pill{background:#e7eef3;color:var(--primary)}
+.status-box{margin-top:15px;padding:13px;border:1px solid var(--border);border-radius:10px;background:var(--surface-soft)}.compact-status{margin:6px 0 14px}
+.result-block{padding:16px 0;border-bottom:1px solid var(--border)}.result-block:last-child{border-bottom:0}.result-block h3{margin:0 0 9px}.result-list{margin:0;padding-left:21px}.alert-list li::marker{color:var(--danger)}
+.counter{color:var(--muted);font-size:.85rem}
+.saved-list,.law-list{display:grid;gap:13px;margin-top:17px}.saved-item,.law-card{padding:16px;border:1px solid var(--border);border-radius:12px;background:var(--surface-soft)}.saved-item h3,.law-card h3{margin:0}.saved-meta,.law-number{color:var(--muted);font-size:.86rem}.saved-preview{white-space:pre-wrap}
+.law-kind{display:inline-block;margin-top:7px;padding:3px 8px;border-radius:999px;background:#e5edf3;color:var(--primary);font-size:.77rem;font-weight:900;text-transform:uppercase}.law-reference{padding-left:20px}.official-link{font-weight:800;color:var(--primary2)}
+.procedure-card summary{cursor:pointer}.procedure-card h4{margin-bottom:5px}
+.ai-meta{padding:10px 0}.ai-meta p{margin:7px 0}.progress-wrap{display:grid;gap:7px;margin-top:16px}progress{width:100%;height:16px}
+footer{display:flex;justify-content:space-between;gap:16px;padding:20px max(18px,calc((100vw - 1320px)/2));background:#081925;color:#ccd9e2}
+.toast{position:fixed;right:18px;bottom:18px;z-index:99;max-width:min(430px,calc(100% - 36px));padding:13px 16px;border-radius:10px;background:#17212a;color:#fff;box-shadow:var(--shadow);opacity:0;transform:translateY(12px);pointer-events:none;transition:.2s}.toast.show{opacity:1;transform:translateY(0)}
+@media(max-width:950px){.app-header{flex-direction:column}.main-grid,.two-columns{grid-template-columns:1fr}}
+@media(max-width:580px){.container{width:min(100% - 18px,1320px)}.card{padding:16px}.brand-mark{width:55px;height:55px;border-radius:14px}.checkbox-grid{grid-template-columns:1fr}.section-heading{flex-direction:column}.button{width:100%}footer{flex-direction:column}}

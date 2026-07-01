@@ -1,0 +1,73 @@
+{
+  "version": "sentinela-demo-2.0",
+  "updatedAt": "2026-07-01",
+  "source": "Base pública demonstrativa — importe o POP local para uso completo",
+  "items": [
+    {
+      "id": "registro-geral",
+      "types": [
+        "*"
+      ],
+      "keywords": [],
+      "questions": [
+        "A narrativa está em ordem cronológica?",
+        "Foi separado o que foi declarado do que foi constatado?"
+      ],
+      "procedures": [
+        "Registrar origem do atendimento, data, horário, local e sequência das diligências.",
+        "Identificar a fonte de cada informação relevante.",
+        "Relacionar objetos, vestígios, consultas, encaminhamentos e destino das partes quando existentes."
+      ],
+      "alerts": [
+        "Não substituir fatos concretos por conclusão jurídica genérica."
+      ],
+      "references": []
+    },
+    {
+      "id": "dados-celular",
+      "types": [
+        "dados_celular"
+      ],
+      "keywords": [
+        "celular",
+        "dados",
+        "senha",
+        "conta"
+      ],
+      "questions": [
+        "Há indício concreto de acesso indevido ou apenas suspeita?",
+        "Houve prejuízo ou movimentação não reconhecida?"
+      ],
+      "procedures": [
+        "Registrar exatamente o que o comunicante declarou e quais elementos possui.",
+        "Distinguir suspeita de acesso de comprovação de subtração, fraude ou prejuízo.",
+        "Registrar diligências realizadas, resultado e orientações efetivamente fornecidas."
+      ],
+      "alerts": [
+        "Não afirmar roubo ou furto de dados sem elementos objetivos."
+      ],
+      "references": []
+    },
+    {
+      "id": "abordagem-demo",
+      "types": [
+        "abordagem",
+        "atitude_suspeita"
+      ],
+      "keywords": [
+        "abordagem",
+        "busca pessoal"
+      ],
+      "questions": [
+        "Qual fato objetivo motivou a intervenção?"
+      ],
+      "procedures": [
+        "Descrever os elementos percebidos antes da abordagem e o resultado das consultas e buscas."
+      ],
+      "alerts": [
+        "Evitar expressões vagas desacompanhadas de fatos concretos."
+      ],
+      "references": []
+    }
+  ]
+}

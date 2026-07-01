@@ -1,0 +1,836 @@
+{
+  "version": "federal-operacional-1.1.0",
+  "reviewedAt": "2026-07-01",
+  "scope": "Núcleo federal e jurisprudencial para apoio à consulta offline. Não é compilação exaustiva.",
+  "notice": "Resumos operacionais não substituem a leitura do texto oficial consolidado, do POP da Corporação, de normas estaduais ou orientação da autoridade competente.",
+  "items": [
+    {
+      "id": "cf88",
+      "kind": "constituição",
+      "title": "Constituição da República Federativa do Brasil",
+      "number": "CF/1988",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "occurrenceTypes": [
+        "*"
+      ],
+      "tags": [
+        "domicilio",
+        "prisao",
+        "direitos",
+        "busca",
+        "flagrante",
+        "seguranca publica"
+      ],
+      "references": [
+        {
+          "ref": "art. 5º, XI",
+          "summary": "Proteção do domicílio e hipóteses constitucionais de ingresso."
+        },
+        {
+          "ref": "art. 5º, LXI",
+          "summary": "Prisão em flagrante ou por ordem judicial escrita e fundamentada, ressalvadas hipóteses militares."
+        },
+        {
+          "ref": "art. 5º, LXIII",
+          "summary": "Direitos do preso, inclusive silêncio e assistência."
+        },
+        {
+          "ref": "art. 144",
+          "summary": "Estrutura e atribuições constitucionais da segurança pública."
+        }
+      ],
+      "cautions": [
+        "A inviolabilidade domiciliar exige análise concreta e registro detalhado dos fundamentos."
+      ]
+    },
+    {
+      "id": "codigo-penal",
+      "kind": "código",
+      "title": "Código Penal",
+      "number": "Decreto-Lei nº 2.848/1940",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "occurrenceTypes": [
+        "violencia_domestica",
+        "furto",
+        "roubo",
+        "ameaca_injuria",
+        "outros"
+      ],
+      "tags": [
+        "lesao",
+        "ameaca",
+        "perseguicao",
+        "furto",
+        "roubo",
+        "dano",
+        "receptacao",
+        "resistencia",
+        "desobediencia",
+        "desacato"
+      ],
+      "references": [
+        {
+          "ref": "arts. 121 e 129",
+          "summary": "Crimes contra a vida e lesão corporal; registrar conduta, meio, resultado e circunstâncias."
+        },
+        {
+          "ref": "arts. 147 e 147-A",
+          "summary": "Ameaça e perseguição; registrar palavras, contexto, reiteração, meio e temor relatado."
+        },
+        {
+          "ref": "arts. 155, 157 e 180",
+          "summary": "Furto, roubo e receptação; individualizar subtração, violência, posse e origem do bem."
+        },
+        {
+          "ref": "arts. 163, 329, 330 e 331",
+          "summary": "Dano, resistência, desobediência e desacato; descrever atos e palavras concretos, sem rótulos genéricos."
+        }
+      ],
+      "cautions": [
+        "Não substituir a descrição dos fatos pela simples indicação do tipo penal."
+      ]
+    },
+    {
+      "id": "cpp",
+      "kind": "código",
+      "title": "Código de Processo Penal",
+      "number": "Decreto-Lei nº 3.689/1941",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+      "occurrenceTypes": [
+        "*"
+      ],
+      "tags": [
+        "local de crime",
+        "vestigio",
+        "cadeia de custodia",
+        "busca pessoal",
+        "busca domiciliar",
+        "flagrante",
+        "prisao"
+      ],
+      "references": [
+        {
+          "ref": "art. 6º",
+          "summary": "Providências iniciais diante da notícia de infração, preservação e coleta de elementos."
+        },
+        {
+          "ref": "arts. 158-A a 158-F",
+          "summary": "Cadeia de custódia dos vestígios."
+        },
+        {
+          "ref": "arts. 240 a 250, especialmente art. 244",
+          "summary": "Regras de busca e busca pessoal; exige fundamento legal e descrição objetiva."
+        },
+        {
+          "ref": "arts. 292 e 301 a 310",
+          "summary": "Uso de força estritamente necessário e disciplina da prisão em flagrante."
+        }
+      ],
+      "cautions": [
+        "Busca pessoal e ingresso domiciliar também devem observar a Constituição e a jurisprudência atual."
+      ]
+    },
+    {
+      "id": "lcp",
+      "kind": "decreto-lei",
+      "title": "Lei das Contravenções Penais",
+      "number": "Decreto-Lei nº 3.688/1941",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3688.htm",
+      "occurrenceTypes": [
+        "ameaca_injuria",
+        "outros"
+      ],
+      "tags": [
+        "vias de fato",
+        "perturbacao",
+        "sossego"
+      ],
+      "references": [
+        {
+          "ref": "art. 21",
+          "summary": "Vias de fato; registrar atos físicos, lesões aparentes e versões."
+        },
+        {
+          "ref": "art. 42",
+          "summary": "Perturbação do trabalho ou sossego; registrar fonte, duração, intensidade percebida, vítimas e providências."
+        }
+      ],
+      "cautions": [
+        "Conferir alterações, revogações e legislação local aplicável ao caso."
+      ]
+    },
+    {
+      "id": "jecrim",
+      "kind": "lei",
+      "title": "Lei dos Juizados Especiais",
+      "number": "Lei nº 9.099/1995",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+      "occurrenceTypes": [
+        "drogas_consumo",
+        "ameaca_injuria",
+        "outros",
+        "transito_danos",
+        "transito_sem_habilitacao",
+        "transito_alcool",
+        "transito_lesao",
+        "transito_homicidio",
+        "estrangeiros"
+      ],
+      "tags": [
+        "termo circunstanciado",
+        "menor potencial ofensivo",
+        "compromisso"
+      ],
+      "references": [
+        {
+          "ref": "arts. 60, 61 e 69",
+          "summary": "Infrações de menor potencial ofensivo e lavratura de termo circunstanciado, conforme competência e procedimento vigente."
+        }
+      ],
+      "cautions": [
+        "O procedimento concreto deve seguir a regulamentação estadual, o POP e a autoridade competente."
+      ]
+    },
+    {
+      "id": "lei-drogas",
+      "kind": "lei",
+      "title": "Lei de Drogas",
+      "number": "Lei nº 11.343/2006",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+      "occurrenceTypes": [
+        "drogas_consumo",
+        "trafico"
+      ],
+      "tags": [
+        "droga",
+        "maconha",
+        "cocaina",
+        "entorpecente",
+        "trafico",
+        "usuario"
+      ],
+      "references": [
+        {
+          "ref": "art. 28",
+          "summary": "Condutas para consumo pessoal; considerar o Tema 506 do STF para cannabis."
+        },
+        {
+          "ref": "art. 33",
+          "summary": "Condutas relacionadas ao tráfico; registrar circunstâncias concretas sem presumir finalidade."
+        },
+        {
+          "ref": "art. 48",
+          "summary": "Regras procedimentais relacionadas ao art. 28, observada a interpretação constitucional vigente."
+        }
+      ],
+      "cautions": [
+        "Quantidade, isoladamente, não resolve a classificação; registrar acondicionamento, local, conduta, objetos e demais circunstâncias.",
+        "Para cannabis destinada a uso pessoal, consultar obrigatoriamente o Tema 506 do STF."
+      ]
+    },
+    {
+      "id": "maria-penha",
+      "kind": "lei",
+      "title": "Lei Maria da Penha",
+      "number": "Lei nº 11.340/2006",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm",
+      "occurrenceTypes": [
+        "violencia_domestica",
+        "ameaca_injuria"
+      ],
+      "tags": [
+        "mulher",
+        "companheira",
+        "esposa",
+        "violencia domestica",
+        "medida protetiva"
+      ],
+      "references": [
+        {
+          "ref": "arts. 5º e 7º",
+          "summary": "Âmbito e formas de violência doméstica e familiar contra a mulher."
+        },
+        {
+          "ref": "arts. 10 a 12-C",
+          "summary": "Providências e atendimento policial, proteção e encaminhamentos."
+        },
+        {
+          "ref": "arts. 22 a 24",
+          "summary": "Medidas protetivas de urgência."
+        }
+      ],
+      "cautions": [
+        "Priorizar segurança, risco atual, atendimento médico, proteção de dependentes e preservação da palavra da vítima."
+      ]
+    },
+    {
+      "id": "desarmamento",
+      "kind": "lei",
+      "title": "Estatuto do Desarmamento",
+      "number": "Lei nº 10.826/2003",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/2003/L10.826compilado.htm",
+      "occurrenceTypes": [
+        "abordagem",
+        "violencia_domestica",
+        "trafico",
+        "outros"
+      ],
+      "tags": [
+        "arma",
+        "municao",
+        "porte",
+        "posse",
+        "disparo"
+      ],
+      "references": [
+        {
+          "ref": "arts. 12, 14 e 16",
+          "summary": "Posse irregular, porte ilegal e hipóteses qualificadas; individualizar arma, munição, local e documentação."
+        },
+        {
+          "ref": "art. 15",
+          "summary": "Disparo de arma de fogo; registrar direção, local, risco e vestígios."
+        }
+      ],
+      "cautions": [
+        "Não declarar funcionamento, calibre ou numeração sem registrar a forma da constatação e eventual perícia."
+      ]
+    },
+    {
+      "id": "abuso-autoridade",
+      "kind": "lei",
+      "title": "Lei de Abuso de Autoridade",
+      "number": "Lei nº 13.869/2019",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm",
+      "occurrenceTypes": [
+        "*"
+      ],
+      "tags": [
+        "abuso",
+        "prisao",
+        "constrangimento",
+        "domicilio",
+        "prova"
+      ],
+      "references": [
+        {
+          "ref": "arts. 1º e 2º",
+          "summary": "Âmbito, sujeitos e elementos específicos dos crimes de abuso de autoridade."
+        },
+        {
+          "ref": "arts. 9º, 13, 15, 22 e 25",
+          "summary": "Situações envolvendo privação de liberdade, constrangimento, ingresso em imóvel e obtenção de prova."
+        }
+      ],
+      "cautions": [
+        "Registrar finalidade, fundamento, necessidade, proporcionalidade e circunstâncias concretas de toda medida invasiva."
+      ]
+    },
+    {
+      "id": "uso-forca-lei",
+      "kind": "lei",
+      "title": "Uso de instrumentos de menor potencial ofensivo",
+      "number": "Lei nº 13.060/2014",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13060.htm",
+      "occurrenceTypes": [
+        "abordagem",
+        "violencia_domestica",
+        "trafico",
+        "outros"
+      ],
+      "tags": [
+        "uso da forca",
+        "arma de fogo",
+        "instrumento menos letal",
+        "resistencia"
+      ],
+      "references": [
+        {
+          "ref": "arts. 2º a 6º",
+          "summary": "Princípios, restrições, capacitação, socorro e comunicação relacionados ao uso da força."
+        }
+      ],
+      "cautions": [
+        "Descrever ameaça, resistência, meios empregados, advertências possíveis, resultado e atendimento."
+      ]
+    },
+    {
+      "id": "uso-forca-decreto",
+      "kind": "decreto",
+      "title": "Regulamentação federal do uso da força",
+      "number": "Decreto nº 12.341/2024",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12341.htm",
+      "occurrenceTypes": [
+        "abordagem",
+        "violencia_domestica",
+        "trafico",
+        "outros"
+      ],
+      "tags": [
+        "uso da forca",
+        "letal",
+        "menos letal",
+        "proporcionalidade",
+        "necessidade"
+      ],
+      "references": [
+        {
+          "ref": "texto integral",
+          "summary": "Regulamenta a Lei nº 13.060/2014 e disciplina princípios, níveis, registro e responsabilização."
+        }
+      ],
+      "cautions": [
+        "Deve ser lido em conjunto com normas estaduais, POP e treinamento institucional."
+      ]
+    },
+    {
+      "id": "ctb",
+      "kind": "código",
+      "title": "Código de Trânsito Brasileiro",
+      "number": "Lei nº 9.503/1997",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "occurrenceTypes": [
+        "transito_danos",
+        "transito_sem_habilitacao",
+        "transito_alcool",
+        "transito_lesao",
+        "transito_homicidio",
+        "estrangeiros"
+      ],
+      "tags": [
+        "veiculo",
+        "acidente",
+        "embriaguez",
+        "habilitacao",
+        "omissao de socorro"
+      ],
+      "references": [
+        {
+          "ref": "arts. 165, 165-A e 277",
+          "summary": "Álcool, recusa e meios de constatação administrativa."
+        },
+        {
+          "ref": "arts. 302, 303, 304 e 306",
+          "summary": "Crimes de trânsito envolvendo morte, lesão, omissão de socorro e capacidade psicomotora alterada."
+        },
+        {
+          "ref": "arts. 309 e 310",
+          "summary": "Direção sem habilitação gerando perigo e entrega de direção."
+        }
+      ],
+      "cautions": [
+        "Distinguir infração administrativa, crime, constatação técnica e versão dos envolvidos."
+      ]
+    },
+    {
+      "id": "eca",
+      "kind": "estatuto",
+      "title": "Estatuto da Criança e do Adolescente",
+      "number": "Lei nº 8.069/1990",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
+      "occurrenceTypes": [
+        "violencia_domestica",
+        "furto",
+        "roubo",
+        "ameaca_injuria",
+        "outros"
+      ],
+      "tags": [
+        "crianca",
+        "adolescente",
+        "ato infracional",
+        "apreensao",
+        "conselho tutelar"
+      ],
+      "references": [
+        {
+          "ref": "arts. 103, 106 a 111",
+          "summary": "Ato infracional, apreensão e garantias do adolescente."
+        },
+        {
+          "ref": "arts. 171 a 178",
+          "summary": "Apuração de ato infracional e providências relacionadas à apreensão."
+        },
+        {
+          "ref": "art. 232",
+          "summary": "Vedação de vexame ou constrangimento de criança ou adolescente."
+        }
+      ],
+      "cautions": [
+        "Usar linguagem protetiva, evitar exposição e observar comunicação aos responsáveis e órgãos competentes."
+      ]
+    },
+    {
+      "id": "crianca-vitima",
+      "kind": "lei",
+      "title": "Sistema de garantia de direitos da criança e do adolescente vítima ou testemunha",
+      "number": "Lei nº 13.431/2017",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13431.htm",
+      "occurrenceTypes": [
+        "violencia_domestica",
+        "ameaca_injuria",
+        "outros"
+      ],
+      "tags": [
+        "crianca vitima",
+        "testemunha",
+        "violencia sexual",
+        "escuta especializada",
+        "revitimizacao"
+      ],
+      "references": [
+        {
+          "ref": "arts. 4º a 7º",
+          "summary": "Formas de violência, escuta especializada e depoimento especial."
+        },
+        {
+          "ref": "arts. 9º a 12",
+          "summary": "Proteção contra contato, repetição desnecessária e exposição."
+        }
+      ],
+      "cautions": [
+        "Não realizar entrevista investigativa repetitiva; colher somente o indispensável para proteção e providência imediata."
+      ]
+    },
+    {
+      "id": "henry-borel",
+      "kind": "lei",
+      "title": "Lei Henry Borel",
+      "number": "Lei nº 14.344/2022",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/L14344.htm",
+      "occurrenceTypes": [
+        "violencia_domestica",
+        "outros"
+      ],
+      "tags": [
+        "crianca",
+        "adolescente",
+        "violencia domestica",
+        "medida protetiva"
+      ],
+      "references": [
+        {
+          "ref": "texto integral",
+          "summary": "Prevenção e enfrentamento da violência doméstica e familiar contra criança e adolescente, com medidas protetivas."
+        }
+      ],
+      "cautions": [
+        "Avaliar risco imediato, afastamento, atendimento de saúde, Conselho Tutelar e preservação da vítima."
+      ]
+    },
+    {
+      "id": "pessoa-idosa",
+      "kind": "estatuto",
+      "title": "Estatuto da Pessoa Idosa",
+      "number": "Lei nº 10.741/2003",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm",
+      "occurrenceTypes": [
+        "violencia_domestica",
+        "ameaca_injuria",
+        "furto",
+        "roubo",
+        "outros"
+      ],
+      "tags": [
+        "idoso",
+        "pessoa idosa",
+        "abandono",
+        "apropriacao",
+        "maus tratos"
+      ],
+      "references": [
+        {
+          "ref": "art. 19",
+          "summary": "Comunicação de suspeita ou confirmação de violência contra pessoa idosa."
+        },
+        {
+          "ref": "arts. 95 a 108",
+          "summary": "Crimes previstos no Estatuto; registrar vulnerabilidade, dependência e risco."
+        }
+      ],
+      "cautions": [
+        "Providenciar proteção e atendimento quando houver risco, abandono, lesão ou exploração patrimonial."
+      ]
+    },
+    {
+      "id": "racismo",
+      "kind": "lei",
+      "title": "Lei dos Crimes Raciais",
+      "number": "Lei nº 7.716/1989",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/Leis/L7716compilado.htm",
+      "occurrenceTypes": [
+        "ameaca_injuria",
+        "outros"
+      ],
+      "tags": [
+        "racismo",
+        "injuria racial",
+        "discriminacao",
+        "preconceito",
+        "religiao"
+      ],
+      "references": [
+        {
+          "ref": "arts. 2º-A e 20",
+          "summary": "Injúria racial e práticas de discriminação ou preconceito; registrar palavras, contexto, publicidade, meio e destinatário."
+        }
+      ],
+      "cautions": [
+        "Reproduzir apenas o necessário para documentar a conduta, preservando vítima e testemunhas."
+      ]
+    },
+    {
+      "id": "tortura",
+      "kind": "lei",
+      "title": "Lei dos Crimes de Tortura",
+      "number": "Lei nº 9.455/1997",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+      "occurrenceTypes": [
+        "*"
+      ],
+      "tags": [
+        "tortura",
+        "sofrimento",
+        "castigo",
+        "confissao",
+        "discriminacao"
+      ],
+      "references": [
+        {
+          "ref": "art. 1º",
+          "summary": "Modalidades de tortura, inclusive por ação e omissão em hipóteses legais."
+        }
+      ],
+      "cautions": [
+        "A lei recebeu alteração em 2026; consultar sempre o texto oficial consolidado."
+      ]
+    },
+    {
+      "id": "hediondos",
+      "kind": "lei",
+      "title": "Lei dos Crimes Hediondos",
+      "number": "Lei nº 8.072/1990",
+      "officialUrl": "https://www.planalto.gov.br/Ccivil_03/leis/L8072compilada.htm",
+      "occurrenceTypes": [
+        "violencia_domestica",
+        "furto",
+        "roubo",
+        "trafico",
+        "outros"
+      ],
+      "tags": [
+        "hediondo",
+        "latrocinio",
+        "estupro",
+        "homicidio",
+        "arma restrita"
+      ],
+      "references": [
+        {
+          "ref": "art. 1º",
+          "summary": "Rol legal atualizado de crimes hediondos."
+        },
+        {
+          "ref": "art. 2º",
+          "summary": "Consequências jurídicas gerais."
+        }
+      ],
+      "cautions": [
+        "O rol recebeu alterações recentes; não classificar sem consulta ao texto consolidado."
+      ]
+    },
+    {
+      "id": "identificacao-criminal",
+      "kind": "lei",
+      "title": "Identificação criminal do civilmente identificado",
+      "number": "Lei nº 12.037/2009",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12037.htm",
+      "occurrenceTypes": [
+        "abordagem",
+        "trafico",
+        "furto",
+        "roubo",
+        "outros"
+      ],
+      "tags": [
+        "identificacao",
+        "documento",
+        "impressao digital",
+        "fotografia"
+      ],
+      "references": [
+        {
+          "ref": "arts. 2º e 3º",
+          "summary": "Documentos e hipóteses legais de identificação criminal."
+        }
+      ],
+      "cautions": [
+        "A identificação criminal não deve ser realizada como rotina fora das hipóteses legais."
+      ]
+    },
+    {
+      "id": "susp",
+      "kind": "lei",
+      "title": "Sistema Único de Segurança Pública",
+      "number": "Lei nº 13.675/2018",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13675.htm",
+      "occurrenceTypes": [
+        "apoio_area",
+        "outros"
+      ],
+      "tags": [
+        "seguranca publica",
+        "integracao",
+        "cooperacao",
+        "susp"
+      ],
+      "references": [
+        {
+          "ref": "texto integral",
+          "summary": "Organização, princípios e integração dos órgãos de segurança pública."
+        }
+      ],
+      "cautions": [
+        "Não substitui as competências constitucionais, leis estaduais ou normas internas."
+      ]
+    },
+    {
+      "id": "lob-pm",
+      "kind": "lei",
+      "title": "Lei Orgânica Nacional das Polícias Militares e Corpos de Bombeiros Militares",
+      "number": "Lei nº 14.751/2023",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14751.htm",
+      "occurrenceTypes": [
+        "apoio_area",
+        "outros"
+      ],
+      "tags": [
+        "policia militar",
+        "competencia",
+        "organizacao",
+        "policiamento ostensivo"
+      ],
+      "references": [
+        {
+          "ref": "texto integral",
+          "summary": "Normas gerais nacionais de organização, competências e funcionamento institucional."
+        }
+      ],
+      "cautions": [
+        "Deve ser aplicada junto à legislação do Rio Grande do Sul e às normas da Brigada Militar."
+      ]
+    },
+    {
+      "id": "tema-280",
+      "kind": "jurisprudência vinculante",
+      "title": "STF — Tema 280: ingresso forçado em domicílio",
+      "number": "RE 603.616",
+      "officialUrl": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=3774503&numeroProcesso=603616&numeroTema=280",
+      "occurrenceTypes": [
+        "abordagem",
+        "trafico",
+        "violencia_domestica",
+        "outros"
+      ],
+      "tags": [
+        "domicilio",
+        "ingresso",
+        "casa",
+        "flagrante",
+        "mandado"
+      ],
+      "references": [
+        {
+          "ref": "Tema 280",
+          "summary": "Ingresso sem mandado exige fundadas razões, justificadas posteriormente, de situação de flagrante no interior."
+        }
+      ],
+      "cautions": [
+        "Denúncia genérica ou constatação posterior não substitui a justificativa existente antes do ingresso."
+      ]
+    },
+    {
+      "id": "sv-11",
+      "kind": "súmula vinculante",
+      "title": "STF — Súmula Vinculante nº 11",
+      "number": "SV 11",
+      "officialUrl": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1220",
+      "occurrenceTypes": [
+        "*"
+      ],
+      "tags": [
+        "algema",
+        "algemas",
+        "resistencia",
+        "fuga",
+        "integridade"
+      ],
+      "references": [
+        {
+          "ref": "SV 11",
+          "summary": "Uso de algemas somente nas hipóteses excepcionais descritas na súmula, com justificativa por escrito."
+        }
+      ],
+      "cautions": [
+        "Registrar resistência, risco de fuga ou perigo à integridade que justificou a medida."
+      ]
+    },
+    {
+      "id": "busca-pessoal-stj",
+      "kind": "jurisprudência",
+      "title": "STJ — Fundada suspeita para busca pessoal",
+      "number": "RHC 158.580/BA e jurisprudência posterior",
+      "officialUrl": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2025/30032025-A-interpretacao-do-STJ-sobre-as-possibilidades-de-busca-pessoal-e-a-validade-das-provas-encontradas.aspx",
+      "occurrenceTypes": [
+        "abordagem",
+        "drogas_consumo",
+        "trafico",
+        "furto",
+        "roubo",
+        "outros"
+      ],
+      "tags": [
+        "busca pessoal",
+        "revista",
+        "fundada suspeita",
+        "denuncia anonima"
+      ],
+      "references": [
+        {
+          "ref": "RHC 158.580/BA",
+          "summary": "Fundada suspeita deve decorrer de elementos objetivos e ser descrita com precisão; impressão subjetiva isolada é insuficiente."
+        }
+      ],
+      "cautions": [
+        "Registrar os elementos anteriores à busca, não apenas o resultado encontrado."
+      ]
+    },
+    {
+      "id": "tema-506",
+      "kind": "jurisprudência vinculante",
+      "title": "STF — Tema 506: cannabis para uso pessoal",
+      "number": "RE 635.659",
+      "officialUrl": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4034145&numeroProcesso=635659&numeroTema=506",
+      "occurrenceTypes": [
+        "drogas_consumo",
+        "trafico"
+      ],
+      "tags": [
+        "maconha",
+        "cannabis",
+        "40 gramas",
+        "seis plantas",
+        "uso pessoal"
+      ],
+      "references": [
+        {
+          "ref": "Tema 506",
+          "summary": "Porte de cannabis para uso pessoal não constitui infração penal; há presunção relativa de uso pessoal até 40 g ou 6 plantas-fêmeas, sem impedir análise das circunstâncias concretas."
+        }
+      ],
+      "cautions": [
+        "A substância continua proibida e pode ser apreendida; registrar todas as circunstâncias objetivas e seguir o procedimento institucional vigente."
+      ]
+    }
+  ]
+}
